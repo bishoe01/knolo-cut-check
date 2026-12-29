@@ -1,0 +1,26 @@
+{
+  "name": "knolo-cut-check",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/tools": "0.2.2",
+    "@modelcontextprotocol/client": "2.6.0"
+  },
+  "description": "Audit drop-frame edit lists with local, receipt-backed timing rules",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node scripts/demo.mjs",
+    "check": "node src/cli.mjs",
+    "verify": "node scripts/replay.mjs",
+    "oracle": "node oracle/check.mjs"
+  }
+}
